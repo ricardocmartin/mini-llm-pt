@@ -1,0 +1,15 @@
+# Core
+torch
+transformers
+datasets
+sentencepiece
+evaluate
+tqdm
+pyyaml
+accelerate
+
+# CUDA-only (optional)
+bitsandbytes
+
+# Optional (CUDA attention efficiency)
+# xformers
